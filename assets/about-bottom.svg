@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="280" viewBox="0 0 350 280">
+  <style>text{font:14px monospace}.k{fill:#8250df}.v{fill:#0550ae}@media(prefers-color-scheme:dark){.k{fill:#d2a8ff}.v{fill:#a5d6ff}}</style>
+  <text x="14" y="14" class="v">- Microsoft Certified Trainer (MCT)</text>
+  <text x="0" y="54" class="k">focus_areas:</text>
+  <text x="14" y="74" class="v">- Azure Infrastructure &amp; Networking</text>
+  <text x="14" y="94" class="v">- Terraform &amp; Infrastructure as Code</text>
+  <text x="14" y="114" class="v">- Cloud Coaching &amp; Mentoring</text>
+  <text x="14" y="134" class="v">- Hands-On Lab Development</text>
+  <text x="0" y="174" class="k">currently_building:</text>
+  <text x="14" y="194" class="v" textLength="330" lengthAdjust="spacingAndGlyphs">- AKS Landing Zone Lab (Enterprise AKS Platform)</text>
+  <text x="14" y="214" class="v">- Azure Network Lab (AZ-700 Prep)</text>
+  <text x="14" y="234" class="v">- Azure From Zero To Hero Lab</text>
+  <text x="0" y="274" textLength="340" lengthAdjust="spacingAndGlyphs"><tspan class="k">fun_fact:</tspan><tspan class="v"> "I believe the best way to learn is by doing!"</tspan></text>
+</svg>

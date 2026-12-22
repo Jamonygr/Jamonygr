@@ -39,12 +39,12 @@
   </a>
 </p>
 
-<table align="right"><tr><td align="center">
-  <img width="200" alt="Microsoft Most Valuable Professional" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_MVP_banner.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img  width="140" alt="Microsoft Certified Trainer" src="https://images.credly.com/size/680x680/images/0e03b9cb-3742-424d-83f4-d268411d2e98/blob" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<pre><table align="right"><tr><td align="center">
+  <img width="200" alt="Microsoft Most Valuable Professional" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_MVP_banner.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img  width="140" alt="Microsoft Certified Trainer" src="https://images.credly.com/size/680x680/images/0e03b9cb-3742-424d-83f4-d268411d2e98/blob" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </td></tr></table>
 
 
-```yaml
+
 name: Chris Panagiotidis
 location: Germany 🇩🇪
 current_role: Azure Cloud Engineer
@@ -64,7 +64,7 @@ currently_building:
   - Azure From Zero To Hero Lab
 
 fun_fact: "I believe the best way to learn is by doing!"
-```
+</pre>
 
 <br clear="right"/>
 

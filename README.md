@@ -39,13 +39,11 @@
   </a>
 </p>
 
-<pre><table align="right"><tr><td align="center">
-  <img width="200" alt="Microsoft Most Valuable Professional" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_MVP_banner.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img  width="140" alt="Microsoft Certified Trainer" src="https://images.credly.com/size/680x680/images/0e03b9cb-3742-424d-83f4-d268411d2e98/blob" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</td></tr></table>
+<pre><img align="right" hspace="280" width="200" alt="Microsoft Most Valuable Professional" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_MVP_banner.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" />
+  
 
 
-
-name: Chris Panagiotidis
+<img align="right" hspace="310" width="140" alt="Microsoft Certified Trainer" src="https://images.credly.com/size/680x680/images/0e03b9cb-3742-424d-83f4-d268411d2e98/blob" />name: Chris Panagiotidis
 location: Germany 🇩🇪
 current_role: Azure Cloud Engineer
 community_roles:

@@ -87,7 +87,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-landing-zone-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Classical%20Building.png" alt="Azure Landing Zone Lab" width="80"/>
+<img src="https://az-icons.com/export/icons/4a06b9d0db1f50ae425508c0a1b52c8a.svg" alt="Azure Landing Zone icon" width="80"/>
 <br><b>Azure Landing Zone Lab</b>
 <br><sub>Hub-spoke networking with firewall, VPN, identity, governance, and monitoring</sub>
 <br><br>
@@ -97,7 +97,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-network-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" alt="Azure Network Lab" width="80"/>
+<img src="https://az-icons.com/export/icons/9ce91d1b8b6a603465bce8cf22448afc.svg" alt="Azure Virtual WAN icon" width="80"/>
 <br><b>Azure Network Lab</b>
 <br><sub>Virtual WAN, Route Server, VPN, and private networking for AZ-700</sub>
 <br><br>
@@ -107,7 +107,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/Azure-From-Zero-To-Hero">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" alt="Azure From Zero To Hero" width="80"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure logo" width="80"/>
 <br><b>Azure From Zero To Hero</b>
 <br><sub>Learn Terraform and deploy Windows workloads, networking, security, and monitoring on Azure</sub>
 <br><br>
@@ -124,7 +124,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 <tr>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/az900-azure-fundamentals-labs">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Cloud.png" alt="AZ-900 Fundamentals Labs" width="80"/>
+<img src="https://images.credly.com/size/680x680/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/image.png" alt="Azure Fundamentals badge" width="80"/>
 <br><b>AZ-900 Fundamentals Labs</b>
 <br><sub>Build Azure fundamentals through guided cloud, service, and governance exercises</sub>
 <br><br>
@@ -134,7 +134,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/az104-azure-administrator-labs">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" alt="AZ-104 Administrator Labs" width="80"/>
+<img src="https://images.credly.com/size/680x680/images/336eebfc-0ac3-4553-9a67-b402f491f185/azure-administrator-associate-600x600.png" alt="Azure Administrator Associate badge" width="80"/>
 <br><b>AZ-104 Administrator Labs</b>
 <br><sub>28 guided labs and 1,250 practice questions covering Azure identity, storage, compute, networking, and monitoring</sub>
 <br><br>
@@ -144,7 +144,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/Azure-Solutions-Architect-Expert">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Classical%20Building.png" alt="AZ-305 Solutions Architect Labs" width="80"/>
+<img src="https://images.credly.com/size/680x680/images/987adb7e-49be-4e24-b67e-55986bd3fe66/azure-solutions-architect-expert-600x600.png" alt="Azure Solutions Architect Expert badge" width="80"/>
 <br><b>AZ-305 Solutions Architect Labs</b>
 <br><sub>Practise Azure architecture decisions across identity, data, continuity, infrastructure, and migration</sub>
 <br><br>
@@ -154,7 +154,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/az400-azure-devops-engineer-labs">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="AZ-400 DevOps Engineer Labs" width="80"/>
+<img src="https://images.credly.com/size/680x680/images/c3ab66f8-5d59-4afa-a6c2-0ba30a1989ca/CERT-Expert-DevOps-Engineer-600x600.png" alt="DevOps Engineer Expert badge" width="80"/>
 <br><b>AZ-400 DevOps Engineer Labs</b>
 <br><sub>Practise source control, pipelines, security, and observability with Azure DevOps and GitHub</sub>
 <br><br>
@@ -171,7 +171,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 <tr>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-virtual-network-manager-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" alt="Azure Network Manager Lab" width="80"/>
+<img src="https://az-icons.com/images/network-managers/icon.svg" alt="Azure Network Manager icon" width="80"/>
 <br><b>Azure Network Manager Lab</b>
 <br><sub>Validate connectivity, security rules, IPAM, and routing from hub-spoke to mesh</sub>
 <br><br>
@@ -181,7 +181,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-virtual-network-manager-ipam-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" alt="Azure Network Manager IPAM Lab" width="80"/>
+<img src="https://az-icons.com/images/network-managers/icon.svg" alt="Azure Network Manager icon" width="80"/>
 <br><b>Azure Network Manager IPAM Lab</b>
 <br><sub>Allocate IPAM prefixes and explore policy-driven networking, firewall inspection, and mesh connectivity</sub>
 <br><br>
@@ -191,7 +191,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-arc-hybrid-management-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Azure Arc Hybrid Management Lab" width="80"/>
+<img src="https://az-icons.com/images/azure-arc/icon.svg" alt="Azure Arc icon" width="80"/>
 <br><b>Azure Arc Hybrid Management Lab</b>
 <br><sub>Manage hybrid Windows and Linux servers with policy, monitoring, and patching</sub>
 <br><br>
@@ -201,7 +201,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/full-ad-domain-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Key.png" alt="Full AD Domain Lab" width="80"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" alt="Windows logo" width="80"/>
 <br><b>Full AD Domain Lab</b>
 <br><sub>Build Azure-hosted Active Directory with DNS, group policies, PKI, and services</sub>
 <br><br>
@@ -218,7 +218,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 <tr>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-avd-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Azure Virtual Desktop Lab" width="80"/>
+<img src="https://az-icons.com/export/icons/797185332cbc00efb57c9ebeaf45be3c.svg" alt="Azure Virtual Desktop icon" width="80"/>
 <br><b>Azure Virtual Desktop Lab</b>
 <br><sub>Deploy pooled desktops, RemoteApps, FSLogix profiles, autoscale, and operational monitoring</sub>
 <br><br>
@@ -228,7 +228,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-platform-engineering-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Package.png" alt="Azure Platform Engineering Lab" width="80"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure logo" width="80"/>
 <br><b>Azure Platform Engineering Lab</b>
 <br><sub>Build self-service golden paths with automated provisioning, deployment, monitoring, and cleanup</sub>
 <br><br>
@@ -238,7 +238,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-private-build-agents-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" alt="Azure Private Build Agents Lab" width="80"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps logo" width="80"/>
 <br><b>Azure Private Build Agents Lab</b>
 <br><sub>Provision private Managed DevOps Pools with controlled egress and private endpoints</sub>
 <br><br>
@@ -248,7 +248,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/windows-failover-clustering-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Windows Failover Clustering Lab" width="80"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" alt="Windows logo" width="80"/>
 <br><b>Windows Failover Clustering Lab</b>
 <br><sub>Deploy two-node Windows clusters with shared disks, Cloud Witness, and failover drills</sub>
 <br><br>
@@ -265,7 +265,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 <tr>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-operation-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Azure Operation Lab" width="80"/>
+<img src="https://az-icons.com/export/icons/227729af9ea80e3e85ca0beb68343780.svg" alt="Azure Monitor icon" width="80"/>
 <br><b>Azure Operation Lab</b>
 <br><sub>Practise Azure monitoring, patching, automation, backup, governance, and incident response</sub>
 <br><br>
@@ -285,7 +285,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/finops-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Money%20Bag.png" alt="Azure FinOps Lab" width="80"/>
+<img src="https://az-icons.com/images/cost-management/icon.svg" alt="Azure Cost Management icon" width="80"/>
 <br><b>Azure FinOps Lab</b>
 <br><sub>Control Azure spend with budgets, cost exports, Infracost, and shutdown schedules</sub>
 <br><br>
@@ -295,7 +295,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/Jamonygr/azure-chaos-studio-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Test%20Tube.png" alt="Azure Chaos Studio Lab" width="80"/>
+<img src="https://az-icons.com/images/azure-chaos-studio/icon.svg" alt="Azure Chaos Studio icon" width="80"/>
 <br><b>Azure Chaos Studio Lab</b>
 <br><sub>Practise controlled CPU pressure and shutdown experiments against Windows scale sets</sub>
 <br><br>
@@ -310,7 +310,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 <tr>
 <td align="center" valign="top" width="50%">
 <a href="https://github.com/Jamonygr/azure-migration-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Package.png" alt="Azure Migration Lab" width="80"/>
+<img src="https://az-icons.com/images/azure-migrate/icon.svg" alt="Azure Migrate icon" width="80"/>
 <br><b>Azure Migration Lab</b>
 <br><sub>Practise Azure-hosted application, SQL, and file migration with rehearsal, cutover, rollback, and cleanup</sub>
 <br><br>
@@ -320,7 +320,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="50%">
 <a href="https://github.com/Jamonygr/sre-agent">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="SRE Agent Azure Lab" width="80"/>
+<img src="https://az-icons.com/export/icons/227729af9ea80e3e85ca0beb68343780.svg" alt="Azure Monitor icon" width="80"/>
 <br><b>SRE Agent Azure Lab</b>
 <br><sub>Practise Azure incident detection, telemetry, and guided remediation with Monitor and Automation</sub>
 <br><br>
@@ -337,7 +337,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 <tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Jamonygr/certified-terraform-associate-azure-edition">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" alt="Terraform Associate: Azure Edition" width="80"/>
+<img src="https://images.credly.com/size/680x680/images/72960b6b-e9b7-4055-a89a-947b9fbf958f/blob" alt="Terraform Associate badge" width="80"/>
 <br><b>Terraform Associate: Azure Edition</b>
 <br><sub>Prepare for Terraform Associate with Azure scenarios covering workflows, state, and modules</sub>
 <br><br>
@@ -347,7 +347,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Jamonygr/azure-terraform-pipeline-with-stages">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="Azure Terraform Pipeline" width="80"/>
+<img src="https://az-icons.com/images/azure-devops/icon.svg" alt="Azure DevOps icon" width="80"/>
 <br><b>Azure Terraform Pipeline</b>
 <br><sub>Separate Terraform plan and apply stages using Azure DevOps YAML pipelines</sub>
 <br><br>
@@ -357,7 +357,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Jamonygr/ai-lab">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="Azure AI Lab" width="80"/>
+<img src="https://az-icons.com/images/ai-foundry/icon.svg" alt="Azure AI Foundry icon" width="80"/>
 <br><b>Azure AI Lab</b>
 <br><sub>Learn Azure AI fundamentals, retrieval, responsible AI, and evaluation with practical exercises</sub>
 <br><br>
@@ -372,7 +372,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 <tr>
 <td align="center" valign="top" width="50%">
 <a href="https://github.com/Jamonygr/Terraforming-Azure">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" alt="Terraforming Azure" width="80"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform logo" width="80"/>
 <br><b>Terraforming Azure</b>
 <br><sub>Learn Terraform and Azure through 40 labs, 200 explained questions, and a staged hub-spoke capstone</sub>
 <br><br>
@@ -382,7 +382,7 @@ fun_fact: "I believe the best way to learn is by doing!"
 </td>
 <td align="center" valign="top" width="50%">
 <a href="https://github.com/Jamonygr/terraform-github-actions">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="Terraform GitHub Actions" width="80"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform logo" width="80"/>
 <br><b>Terraform GitHub Actions</b>
 <br><sub>Reuse Terraform workflows with Azure OIDC, plan/apply, security checks, cost review, and drift detection</sub>
 <br><br>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="100" viewBox="0 0 450 100">
+  <style>text{font:14px monospace}.k{fill:#8250df}.v{fill:#0550ae}@media(prefers-color-scheme:dark){.k{fill:#d2a8ff}.v{fill:#a5d6ff}}</style>
+  <text x="0" y="14"><tspan class="k">name:</tspan><tspan class="v"> Chris Panagiotidis</tspan></text>
+  <text x="0" y="34"><tspan class="k">location:</tspan><tspan class="v"> Germany 🇩🇪</tspan></text>
+  <text x="0" y="54"><tspan class="k">current_role:</tspan><tspan class="v"> Azure Cloud Engineer</tspan></text>
+  <text x="0" y="74" class="k">community_roles:</text>
+  <text x="14" y="94" class="v">- Microsoft MVP</text>
+</svg>

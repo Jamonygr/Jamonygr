@@ -39,30 +39,9 @@
   </a>
 </p>
 
-<pre><img align="right" hspace="280" width="200" alt="Microsoft Most Valuable Professional" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_MVP_banner.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" />
-  
-
-
-<img align="right" hspace="310" width="140" alt="Microsoft Certified Trainer" src="https://images.credly.com/size/680x680/images/0e03b9cb-3742-424d-83f4-d268411d2e98/blob" />name: Chris Panagiotidis
-location: Germany 🇩🇪
-current_role: Azure Cloud Engineer
-community_roles:
-  - Microsoft MVP
-  - Microsoft Certified Trainer (MCT)
-
-focus_areas:
-  - Azure Infrastructure & Networking
-  - Terraform & Infrastructure as Code
-  - Cloud Coaching & Mentoring
-  - Hands-On Lab Development
-
-currently_building:
-  - AKS Landing Zone Lab (Enterprise AKS platform)
-  - Azure Network Lab (AZ-700 Prep)
-  - Azure From Zero To Hero Lab
-
-fun_fact: "I believe the best way to learn is by doing!"
-</pre>
+<table><tr><td width="800"><pre><img align="right" hspace="60" width="200" alt="Microsoft Most Valuable Professional" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_MVP_banner.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" /><img src="https://raw.githubusercontent.com/Jamonygr/Jamonygr/main/assets/about-top.svg" alt="name: Chris Panagiotidis; location: Germany; current_role: Azure Cloud Engineer; community_roles: Microsoft MVP" />
+<img align="right" hspace="90" width="140" alt="Microsoft Certified Trainer" src="https://images.credly.com/size/680x680/images/0e03b9cb-3742-424d-83f4-d268411d2e98/blob" /><img src="https://raw.githubusercontent.com/Jamonygr/Jamonygr/main/assets/about-bottom.svg" alt="Microsoft Certified Trainer (MCT); focus areas: Azure Infrastructure &amp; Networking, Terraform &amp; Infrastructure as Code, Cloud Coaching &amp; Mentoring, Hands-On Lab Development; currently building: AKS Landing Zone Lab (Enterprise AKS Platform), Azure Network Lab (AZ-700 Prep), Azure From Zero To Hero Lab; fun fact: I believe the best way to learn is by doing!" />
+</pre></td></tr></table>
 
 <br clear="right"/>
 

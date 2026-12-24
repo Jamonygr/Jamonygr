@@ -288,7 +288,7 @@
 
 <table align="center" width="100%">
 <tr>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="33%">
 <a href="https://github.com/Jamonygr/azure-migration-lab">
 <img src="https://az-icons.com/images/azure-migrate/icon.svg" alt="Azure Migrate icon" width="80"/>
 <br><b>Azure Migration Lab</b>
@@ -298,7 +298,7 @@
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white" alt="PowerShell"/>
 </a>
 </td>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="33%">
 <a href="https://github.com/Jamonygr/sre-agent">
 <img src="https://az-icons.com/export/icons/227729af9ea80e3e85ca0beb68343780.svg" alt="Azure Monitor icon" width="80"/>
 <br><b>SRE Agent Azure Lab</b>
@@ -308,6 +308,7 @@
 <img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square" alt="Azure Monitor"/>
 </a>
 </td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/Jamonygr/azure-infrastructure-troubleshooting-lab"><img src="https://az-icons.com/images/service-health/icon.svg" alt="Azure Service Health icon" width="80"/><br><b>Azure Infrastructure Troubleshooting Lab</b><br><sub>Investigate 30 simulated Azure incidents with progressive hints and automated validation.</sub><br><br><img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white" alt="PowerShell"/> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" alt="Azure"/></a></td>
 </tr>
 </table>
 
